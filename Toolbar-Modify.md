@@ -2,7 +2,7 @@ The Modify Toolbar offers:
 * drill holes
 * [fillet edges](https://www.freecadweb.org/wiki/Part_Fillet)
 * [chamfer edges](https://www.freecadweb.org/wiki/Part_Chamfer)
-* shell solids
+* [shell solids](https://www.freecadweb.org/wiki/Part_Thickness)
 * draft walls
 * apply thread to cylinders
 * split parts
