@@ -1,8 +1,8 @@
 The Surface Toolbar offers:
 * thicken a Surface
-* stich surfaces
+* [stich surfaces](Surface-Stitch)
 * sculpt surfaces
-* create a face from a wire
+* [create a face from a wire](Boundary-Patch)
 * trim Surface
 * delete face
 * replace face
