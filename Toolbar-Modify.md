@@ -11,4 +11,5 @@ The Modify Toolbar offers:
 * copy parts
 * move part
 * direct edit part
+
 ![Toolbar](https://github.com/jmplonka/InventorLoader/raw/master/Docu/TB_Modify.png)
