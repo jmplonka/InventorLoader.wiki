@@ -1,0 +1,1 @@
+Creates a face from selected wires. Each wire must be closed.
