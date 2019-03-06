@@ -1,5 +1,5 @@
 The Surface Toolbar offers:
-* thicken a Surface
+* [thicken a Surface](https://www.freecadweb.org/wiki/Part_Offset)
 * [stich surfaces](Surface-Stitch)
 * sculpt surfaces
 * [create a face from a wire](Boundary-Patch)
