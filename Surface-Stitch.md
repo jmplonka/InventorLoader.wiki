@@ -1,0 +1,1 @@
+Stiches several surves together if they are have same edges.
