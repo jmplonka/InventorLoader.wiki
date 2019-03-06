@@ -1,5 +1,5 @@
 The Create Toolbar offers:
-* create 2D or 3D Sketches
+* [create 2D](Sketch-2D) or [3D Sketches](Sketch-3D)
 * create a block from a Sketch
 * extrude a profile
 * revolve a profile
