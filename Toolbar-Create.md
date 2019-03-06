@@ -9,6 +9,6 @@ The Create Toolbar offers:
 * create a coil
 * emboss/engrave a profile
 * create a freeform
-* create an [iPart Feature](FxIPart)
+* create an iPart Feature
 
 ![Toolbar](https://github.com/jmplonka/InventorLoader/raw/master/Docu/TB_Create.png)
