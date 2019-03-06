@@ -1,0 +1,1 @@
+Sketch 2D simply behaves the same way as the sketcher plugin wors to create "normal" sketches.
