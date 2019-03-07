@@ -21,5 +21,5 @@ parameters ("Width", "Length", "Height", "Diameter ") for each part in a separat
 The two tables are linked via the the names of the parameters.
 
 The two tables can be used when creating a iPart factory to export each variation to
-STL (e.g. for 3D-prototyping).
+STL (e.g. for 3D-prototyping). See the preview on [youtube](https://youtu.be/IjnB1zgYJm8)
 
