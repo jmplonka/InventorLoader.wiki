@@ -10,5 +10,7 @@ Filestructure
 
 For similar look'n feel, it provides a [workbench](Workbench) with simmilar commands as Inventor.
 
+Interested in new FreeCAD-Features added Bytes This add-on? Have a look at the [tutorials](Tutorials)
+
 (currently under heavy construction)
 
