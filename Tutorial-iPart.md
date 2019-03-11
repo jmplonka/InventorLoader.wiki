@@ -1,3 +1,14 @@
+# Motivation
+Let's think about something like constructing a set of screws.
+Ech screw with a different diameter and length.
+
+# Options
+* You can now create a part for each desired dimaeter and leng - could be time-consuming.
+* Or much easyer: define a base screw and set up all parameters and their relation, define the parameters
+for each variant. And - if necessary, define simply a new variant be appending a new set. Don't worry
+creating Part-Variants will do the most of the work for you automatically.
+
+# Technical information
 Part-Variations, or simply iPart, allows you to vary the diameters of your construction (e.g. a screw) by a dedicated set of parameters (e.g. the length and diameter of the screw).
 
 In principle you need two tables:
