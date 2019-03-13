@@ -1,7 +1,7 @@
 # Motivation
 Let's think about something like constructing a set of perforated plates with an eyelet.
 Each part with a different number fo punched holes in x and y direction and different eyelet diameters.
-
+![Tutorial-iPart_A](https://user-images.githubusercontent.com/25669562/54303912-57c5d400-45c4-11e9-9ef3-5c6cda4b73db.png)
 # Options
 * You can now create a part for each desired dimaeter number of holes and eyelet Diameter - could be time-consuming.
 * Or much easyer: define a eyelet-plate and set up all parameters and their relation, define the parameters
@@ -15,11 +15,12 @@ In principle you need two tables:
 * The first table holds all used parameters (fixed and hinged). The value of the parameter can be used inside your construction by using formulas instead of the raw value.
 * The second table consists of a unique name for your part variation an a defined set of parameters. 
 
-First of all: switch to worbnech "Inventor"
+First of all: switch to worbnech "Inventor":
+![Tutorial-iPart_C](https://user-images.githubusercontent.com/25669562/54304558-b770af00-45c5-11e9-8040-c0e29916e67c.png)
 
 Let's start with our construction ([download 1st-step-costruction](../raw/master/Examples/Tutorial-iPart.Step01.FCStd)). Therefore we need a 2D-Sketchfor the shape of our plate with the eyelet (Menu: Inventor->Create Sketch->2D-Sketch [I, 2]) and select XY-Plane a the sketch's base orientation (no Offset and no reverse direction needed):
 
-<IMG #TODO>
+![Tutorial-iPart_B](https://user-images.githubusercontent.com/25669562/54304401-58ab3580-45c5-11e9-80ed-e9481f9c1d3a.png)
 
 Don't draw the perforation holes. They will be constructed later using the rectangular pattern
 
